@@ -1,7 +1,5 @@
 export const URLS = {
-  mo: "https://portal.rnis.mosreg.ru",
-  perm: "https://transport.permkrai.ru",
-  kamchatka: "https://portal-pilot.t1-group.ru",
-  cloud: "https://rnis-portal.t1-group.ru",
-  permDev: "https://perm-portal.vercel.app",
+  hmao: "https://2ez3p1-89-19-213-196.ru.tuna.am/map-bus",
+  stavr: "https://p7cpz0-89-19-213-196.ru.tuna.am/map-bus",
+  cloud: "https://vggety-89-19-213-196.ru.tuna.am",
 };
