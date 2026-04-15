@@ -22,12 +22,8 @@ const main = async () => {
 
   bot.command("start", async (ctx) => {
     const keyboard = new InlineKeyboard()
-      .webApp("МО", URLS.mo)
-      .webApp("Камчатка", URLS.kamchatka)
-      .row()
-      .webApp("Пермь", URLS.perm)
-      .webApp("Пермь dev", URLS.permDev)
-      .row()
+      .webApp("ХМАО", URLS.hmao)
+      .webApp("Ставрополь", URLS.stavr)
       .webApp("Облако", URLS.cloud);
 
     await ctx.reply("Выберите город:", { reply_markup: keyboard });
