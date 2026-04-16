@@ -3,6 +3,12 @@ import { Bot, InlineKeyboard, Keyboard } from "grammy";
 import { URLS } from "./constants.js";
 
 const main = async () => {
+  if (!process.env.TG_API_KEY) {
+    throw new Error(
+      "Api ключ не найден, необходимо добавить ключ в .env -> TG_API_KEY",
+    );
+  }
+
   const bot = new Bot(process.env.TG_API_KEY);
 
   bot.on("message:document", async (ctx) => {
